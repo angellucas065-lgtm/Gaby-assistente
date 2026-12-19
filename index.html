@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11142b">
+  <meta name="description" content="Gaby — sua assistente pessoal inteligente.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Gaby — sua assistente</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">G</div><div><strong>Gaby</strong><small>SUA ASSISTENTE</small></div></div>
+      <button class="new-chat" id="newChat">＋ Nova conversa</button>
+      <div class="side-label">SEU ESPAÇO</div>
+      <button class="nav-item active" data-view="chat">◉ <span>Conversar</span></button>
+      <button class="nav-item" data-view="tasks">✓ <span>Tarefas</span></button>
+      <button class="nav-item" data-view="finance">▤ <span>Organização financeira</span></button>
+      <div class="sidebar-bottom"><div class="online-dot"></div><span>Gaby está por aqui</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✦ Gaby</div><span class="top-caption">ASSISTENTE PESSOAL</span><div class="avatar">G</div></header>
+      <section class="view active" id="chatView">
+        <div class="welcome"><div class="sparkle">✦</div><p class="eyebrow">OLÁ, QUE BOM TER VOCÊ AQUI</p><h1>Oi! Eu sou a <span>Gaby.</span></h1><p class="subtitle">Sua parceira para organizar ideias, planejar o dia e tirar projetos do papel.</p></div>
+        <div class="suggestions"><button class="suggestion" data-prompt="Me ajude a organizar meu dia">☀️ <span>Organizar meu dia</span><b>↗</b></button><button class="suggestion" data-prompt="Me ajude a organizar minhas finanças">💰 <span>Organizar minhas finanças</span><b>↗</b></button><button class="suggestion" data-prompt="Quero começar um novo projeto">🚀 <span>Começar um projeto</span><b>↗</b></button></div>
+        <div class="chat-area" id="messages"><div class="message gaby-message"><div class="mini-avatar">G</div><div class="bubble">Pode falar comigo. O que vamos fazer hoje?</div></div></div>
+        <form class="composer" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Escreva sua mensagem para a Gaby..." aria-label="Mensagem"><button type="submit" aria-label="Enviar">➤</button></form><p class="disclaimer">Protótipo inicial • As respostas ainda não estão conectadas a um serviço de IA.</p>
+      </section>
+      <section class="view panel-view" id="tasksView"><p class="eyebrow">SEU ESPAÇO</p><h1>Minhas tarefas</h1><p class="subtitle">Anote o que precisa fazer e acompanhe seu progresso.</p><form id="taskForm" class="inline-form"><input id="taskInput" placeholder="Adicionar uma tarefa..."><button>Adicionar</button></form><ul id="taskList" class="task-list"></ul></section>
+      <section class="view panel-view" id="financeView"><p class="eyebrow">SEU ESPAÇO</p><h1>Organização financeira</h1><p class="subtitle">Um lugar simples para acompanhar suas metas.</p><div class="finance-card"><span>META DE ECONOMIA</span><strong>R$ 10.000,00</strong><p>Defina seus aportes e acompanhe sua evolução.</p><div class="progress"><i></i></div><small>Exemplo ilustrativo — ainda sem valores cadastrados.</small></div></section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body></html>
